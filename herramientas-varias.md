@@ -10,3 +10,8 @@ animista.net
 
 ### discord de midudev
 http://discord.gg/midudev
+
+
+### api rapido
+rapidapi.com/hub
+
