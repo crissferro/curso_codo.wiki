@@ -18,3 +18,9 @@ rapidapi.com/hub
 
 ### sitio web para desarrolladores.
 Un lugar donde podés aprender cualquier lenguaje y su framework gratis. https://freecourses.github.io
+
+
+
+### ed.team cursos gratis
+https://app.ed.team/cursos/javascript
+
